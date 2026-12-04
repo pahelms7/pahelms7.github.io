@@ -629,6 +629,48 @@
       background: var(--red); flex-shrink: 0; margin-top: 0.55rem;
     }
 
+    /* ---- VIDEO -------------------------------------------------- */
+    .video-wrap { max-width: 760px; }
+    .video-facade {
+      position: relative; display: block; width: 100%;
+      aspect-ratio: 16 / 9; padding: 0; border: 0; cursor: pointer;
+      border-radius: var(--r); overflow: hidden; background: var(--navy);
+    }
+    .video-facade img, .video-facade iframe {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; border: 0;
+    }
+    .video-play {
+      position: absolute; top: 50%; left: 50%;
+      width: 72px; height: 72px; margin: -36px 0 0 -36px;
+      border-radius: 50%; background: var(--red);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+      transition: transform 150ms ease, background 150ms ease;
+    }
+    .video-play::after {
+      content: ""; position: absolute; top: 50%; left: 54%;
+      transform: translate(-50%, -50%);
+      border-style: solid; border-width: 13px 0 13px 22px;
+      border-color: transparent transparent transparent #fff;
+    }
+    .video-facade:hover .video-play,
+    .video-facade:focus-visible .video-play { background: var(--red-ink); transform: scale(1.06); }
+    .video-wrap h3 { color: var(--navy); margin: 1.75rem 0 0.75rem; }
+    .takeaways { display: flex; flex-direction: column; gap: 0.65rem; }
+    .takeaways li {
+      display: flex; align-items: flex-start; gap: 0.7rem;
+      font-size: 0.9375rem; color: var(--muted);
+    }
+    .transcript { margin-top: 1.75rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .transcript summary {
+      cursor: pointer; padding: 1rem 0; font-weight: 600; color: var(--navy);
+    }
+    .transcript-body { padding-bottom: 1rem; }
+    .transcript-body h4 { color: var(--navy); font-size: 1rem; margin: 1.25rem 0 0.4rem; }
+    .transcript-body h4:first-child { margin-top: 0; }
+    .transcript-body .ts { color: var(--muted); font-weight: 400; font-size: 0.875rem; margin-right: 0.4rem; }
+    .transcript-body p { color: var(--muted); font-size: 0.9375rem; }
+
     /* ---- FAQ ---------------------------------------------------- */
     .faq-wrap { max-width: 700px; }
     .faq-wrap details {
@@ -846,7 +888,15 @@
         "name": "How does myofascial release work differently from massage?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Massage uses gliding and friction strokes to increase circulation and relax muscle tissue. Myofascial release uses slow, still, sustained pressure held at a restriction point in the fascial layer until the tissue responds. The technique, the target tissue, and the physiological mechanism are all different. Both can be valuable, and many patients benefit from both at different points in their care."
+          "text": "Massage uses flowing strokes to ease general muscle tension, while myofascial release holds steady pressure on one restricted spot, says Dr. Paul Helms in Bethesda, MD. Massage moves across the muscle with gliding and friction strokes to help you relax and recover. Myofascial release stays in one place, holding pressure at a restriction until the tissue eases. Both can be valuable, and many patients benefit from both at different points in their care. Watch Dr. Helms explain the difference in the video above."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I do myofascial release at home?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, for ordinary muscle tightness, whether that is a runner's tight calves or a lower back that stiffens after a long day at a desk. A foam roller works well for large areas like the quads, calves, and upper back, and a lacrosse ball reaches smaller spots like the glutes and the muscles around the shoulder blade. Roll slowly until you find the tight spot, hold steady pressure there for 60 to 90 seconds at about a 4 or 5 out of 10, then move right afterward. Self-release is a good way to manage tension between visits, but it cannot find the source of the problem or hold the sustained, specific pressure of hands-on myofascial release. If the same spot keeps coming back, or you feel numbness or pain traveling down an arm or leg, it is time to have it looked at."
         }
       },
       {
@@ -866,6 +916,31 @@
         }
       }
     ]
+  }
+  </script>
+
+  <!-- JSON-LD: VideoObject schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://helmsperformance.com/services/myofascial-release/#video",
+    "name": "How Is Myofascial Release Different From Massage? | Bethesda, MD",
+    "description": "Massage uses flowing strokes to ease general muscle tension, while myofascial release holds steady pressure on one restricted spot, says Dr. Paul Helms in Bethesda, MD. He explains how they feel different and how to choose.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/K_mi3LM8H68/maxresdefault.jpg",
+    "uploadDate": "2026-11-04T00:00:00-05:00",
+    "duration": "PT5M32S",
+    "contentUrl": "https://www.youtube.com/watch?v=K_mi3LM8H68",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/K_mi3LM8H68",
+    "inLanguage": "en-US",
+    "transcript": "How is myofascial release and massage different? Here's the short answer. Massage uses flowing strokes to ease general muscle tension, while myofascial release holds steady pressure on one restricted spot. Massage is a great way to relax and recover. Myofascial release is for the tight spot that keeps coming back as pain. I'm Dr. Paul Helms at Helms Performance in Bethesda, Maryland, and I'll walk you through how they differ and how to choose which one is right for you. What does massage actually do? Most massage falls into a few types: relaxation, deep tissue, and sports massage. The pressure and pace differ, but the approach tends to be the same. The therapist moves across muscle with flowing strokes, kneading, and friction, covering large areas. Massage is very good for stress, general muscle tightness, as well as soreness after a hard workout, and helps recovery between training days. As an example, massage can help a weekend runner who wants to feel reset between long runs, but it can also help a desk worker who feels tension really building up in their shoulders by the end of a long work week. What is myofascial release? Myofascial release is a process of reducing muscle tension carried in your body, in muscle and fascia. Fascia is a connective tissue that wraps around muscle, while muscle is a contractile element that generates force that helps you move and maintain posture. Myofascial just means muscle and fascia together. Myofascial release works by finding the spots that are tight or restricted, applying firm pressure, and holding for anywhere from 30 seconds to 90 seconds, adjusting the angle and depth, as well as adding movement at times for a pin and stretch. The best explanation right now for why myofascial release works is that steady pressure helps to ease your nervous system, so that it stops protectively guarding those muscles. It uses a reflex similar to when you're at the doctor's office and they hit your knee with a hammer and your leg jumps involuntarily. How do massage and myofascial release feel different? Well, massage tends to feel pretty relaxing, and it's felt generally throughout the body. Myofascial release feels very targeted and purposeful. The pressure is deep and steady, and it can be very intense on certain restricted spots. It should feel like good pressure, not pain, almost like a hurts-so-good kind of feeling. If anything feels sharp or wrong, let your clinician know immediately and they'll readjust. Mild soreness the next day after myofascial release is pretty common. So doing a light workout or taking an easy walk tends to help reduce this kind of soreness. Which one should you choose? If you're looking to relax, unwind after a stressful week, or recover from a hard workout, a massage is a great choice. However, if you have one spot that tightens up no matter how much stretching or foam rolling you do, that's when myofascial release makes more sense. And it's done by first performing a thorough exam on the body region, so the clinician knows exactly where to target as well as how to target it. Myofascial release can be great, for example, for runners who pull their calves at the same point every run, or even for someone whose hip hurts every time they garden or climb out of the car. Can you do both massage and myofascial release? Yes, they actually work pretty well together. For example, many of my patients see a massage therapist regularly, and then they come in to me if they have specific points of pain that I can identify and reduce quickly for them. At Helms Performance, myofascial release is usually one part of a cohesive plan. Myofascial release tends to bring pain down and improve range of motion. And then we make sure those improvements are sustained through very specific, precise exercises, while not overloading you with work. So how is myofascial release different from massage? Massage uses flowing strokes to ease muscle tension. Myofascial release holds steady pressure at one specific restricted spot. If you want to relax and recover, a massage is a great choice. If one spot keeps tightening up no matter what, then myofascial release is the better option. I'm Dr. Paul Helms at Helms Performance in Bethesda, Maryland. If you'd like help with a spot that won't let go, you can book an appointment online at helmsperformance.com.",
+    "author": {
+      "@type": "Person",
+      "name": "Dr. Paul Helms"
+    },
+    "publisher": {
+      "@id": "https://helmsperformance.com/#business"
+    }
   }
   </script>
 
@@ -1346,6 +1421,52 @@
     </div>
   </section>
 
+  <!-- VIDEO -->
+  <section class="section bg-white" id="video" aria-labelledby="video-h">
+    <div class="wrap">
+      <div class="sh fade">
+        <span class="eyebrow">Watch</span>
+        <h2 id="video-h">How Is Myofascial Release Different From Massage? Dr. Helms Explains</h2>
+        <p>Whether it's a runner's calf that pulls on every run or a hip that tightens up while gardening, here's how to tell which one you need.</p>
+      </div>
+      <div class="video-wrap fade">
+        <button type="button" class="video-facade" data-video-id="K_mi3LM8H68" aria-label="Play video: How Is Myofascial Release Different From Massage?">
+          <img src="https://i.ytimg.com/vi/K_mi3LM8H68/hqdefault.jpg" alt="Dr. Paul Helms explaining the difference between myofascial release and massage" width="480" height="360" loading="lazy" decoding="async">
+          <span class="video-play" aria-hidden="true"></span>
+        </button>
+
+        <h3>Key takeaways</h3>
+        <ul class="takeaways">
+            <li><span class="cred-dot"></span>Massage uses flowing strokes across large areas to ease general muscle tension and help you relax and recover.</li>
+            <li><span class="cred-dot"></span>Myofascial release holds steady pressure on one restricted spot, usually for 30 to 90 seconds, sometimes while the area is gently moved.</li>
+            <li><span class="cred-dot"></span>Massage feels relaxing and spread out. Myofascial release feels targeted and deep. Mild soreness the next day is common, and an easy walk helps it settle.</li>
+            <li><span class="cred-dot"></span>For stress or soreness after a workout, massage is a great choice. For one spot that keeps tightening up no matter how much you stretch, myofascial release after an exam makes more sense.</li>
+            <li><span class="cred-dot"></span>Many people use both: regular massage for recovery, and myofascial release for a specific problem area.</li>
+        </ul>
+
+        <details class="transcript">
+          <summary>Video transcript</summary>
+          <div class="transcript-body">
+            <h4><span class="ts">0:00</span>How is myofascial release different from massage?</h4>
+            <p>How is myofascial release and massage different? Here's the short answer. Massage uses flowing strokes to ease general muscle tension, while myofascial release holds steady pressure on one restricted spot. Massage is a great way to relax and recover. Myofascial release is for the tight spot that keeps coming back as pain. I'm Dr. Paul Helms at Helms Performance in Bethesda, Maryland, and I'll walk you through how they differ and how to choose which one is right for you.</p>
+            <h4><span class="ts">0:37</span>What does a massage actually do?</h4>
+            <p>What does massage actually do? Most massage falls into a few types: relaxation, deep tissue, and sports massage. The pressure and pace differ, but the approach tends to be the same. The therapist moves across muscle with flowing strokes, kneading, and friction, covering large areas. Massage is very good for stress, general muscle tightness, as well as soreness after a hard workout, and helps recovery between training days. As an example, massage can help a weekend runner who wants to feel reset between long runs, but it can also help a desk worker who feels tension really building up in their shoulders by the end of a long work week.</p>
+            <h4><span class="ts">1:28</span>What is myofascial release?</h4>
+            <p>What is myofascial release? Myofascial release is a process of reducing muscle tension carried in your body, in muscle and fascia. Fascia is a connective tissue that wraps around muscle, while muscle is a contractile element that generates force that helps you move and maintain posture. Myofascial just means muscle and fascia together. Myofascial release works by finding the spots that are tight or restricted, applying firm pressure, and holding for anywhere from 30 seconds to 90 seconds, adjusting the angle and depth, as well as adding movement at times for a pin and stretch. The best explanation right now for why myofascial release works is that steady pressure helps to ease your nervous system, so that it stops protectively guarding those muscles. It uses a reflex similar to when you're at the doctor's office and they hit your knee with a hammer and your leg jumps involuntarily.</p>
+            <h4><span class="ts">2:44</span>How do they feel different on the table?</h4>
+            <p>How do massage and myofascial release feel different? Well, massage tends to feel pretty relaxing, and it's felt generally throughout the body. Myofascial release feels very targeted and purposeful. The pressure is deep and steady, and it can be very intense on certain restricted spots. It should feel like good pressure, not pain, almost like a hurts-so-good kind of feeling. If anything feels sharp or wrong, let your clinician know immediately and they'll readjust. Mild soreness the next day after myofascial release is pretty common. So doing a light workout or taking an easy walk tends to help reduce this kind of soreness.</p>
+            <h4><span class="ts">3:32</span>Which one should you choose?</h4>
+            <p>Which one should you choose? If you're looking to relax, unwind after a stressful week, or recover from a hard workout, a massage is a great choice. However, if you have one spot that tightens up no matter how much stretching or foam rolling you do, that's when myofascial release makes more sense. And it's done by first performing a thorough exam on the body region, so the clinician knows exactly where to target as well as how to target it. Myofascial release can be great, for example, for runners who pull their calves at the same point every run, or even for someone whose hip hurts every time they garden or climb out of the car.</p>
+            <h4><span class="ts">4:16</span>Can you do both?</h4>
+            <p>Can you do both massage and myofascial release? Yes, they actually work pretty well together. For example, many of my patients see a massage therapist regularly, and then they come in to me if they have specific points of pain that I can identify and reduce quickly for them. At Helms Performance, myofascial release is usually one part of a cohesive plan. Myofascial release tends to bring pain down and improve range of motion. And then we make sure those improvements are sustained through very specific, precise exercises, while not overloading you with work.</p>
+            <h4><span class="ts">4:56</span>Quick recap</h4>
+            <p>So how is myofascial release different from massage? Massage uses flowing strokes to ease muscle tension. Myofascial release holds steady pressure at one specific restricted spot. If you want to relax and recover, a massage is a great choice. If one spot keeps tightening up no matter what, then myofascial release is the better option. I'm Dr. Paul Helms at Helms Performance in Bethesda, Maryland. If you'd like help with a spot that won't let go, you can book an appointment online at helmsperformance.com.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="section bg-white" aria-labelledby="faq-h">
     <div class="wrap">
@@ -1373,7 +1494,12 @@
 
         <details>
           <summary>How does myofascial release work differently from massage? <span class="faq-plus" aria-hidden="true">+</span></summary>
-          <p class="faq-body">Massage uses gliding and friction strokes to increase circulation and relax muscle tissue. Myofascial release uses slow, still, sustained pressure held at a restriction point in the fascial layer until the tissue responds. The technique, the target tissue, and the physiological mechanism are all different. Both can be valuable, and many patients benefit from both at different points in their care.</p>
+          <p class="faq-body">Massage uses flowing strokes to ease general muscle tension, while myofascial release holds steady pressure on one restricted spot, says Dr. Paul Helms in Bethesda, MD. Massage moves across the muscle with gliding and friction strokes to help you relax and recover. Myofascial release stays in one place, holding pressure at a restriction until the tissue eases. Both can be valuable, and many patients benefit from both at different points in their care. <a href="#video" class="txt-link">Watch Dr. Helms explain the difference</a> in the video above.</p>
+        </details>
+
+        <details>
+          <summary>Can I do myofascial release at home? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-body">Yes, for ordinary muscle tightness, whether that is a runner's tight calves or a lower back that stiffens after a long day at a desk. A foam roller works well for large areas like the quads, calves, and upper back, and a lacrosse ball reaches smaller spots like the glutes and the muscles around the shoulder blade. Roll slowly until you find the tight spot, hold steady pressure there for 60 to 90 seconds at about a 4 or 5 out of 10, then move right afterward. Self-release is a good way to manage tension between visits, but it cannot find the source of the problem or hold the sustained, specific pressure of hands-on myofascial release. If the same spot keeps coming back, or you feel numbness or pain traveling down an arm or leg, it is time to have it looked at. Read more: <a href="/blog/self-myofascial-release-what-works/" class="txt-link">Self myofascial release: what works at home</a>.</p>
         </details>
 
         <details>
@@ -1618,6 +1744,23 @@
         });
       });
     }());
+
+    // ---- VIDEO FACADE (load the YouTube iframe on click) --------
+    document.querySelectorAll('.video-facade').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.videoId + '?autoplay=1&rel=0';
+        f.title = 'How Is Myofascial Release Different From Massage? | Bethesda, MD';
+        f.loading = 'lazy';
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        f.allowFullscreen = true;
+        var box = document.createElement('div');
+        box.className = 'video-facade';
+        box.appendChild(f);
+        btn.replaceWith(box);
+        f.focus();
+      }, { once: true });
+    });
 
     // ---- SCROLL-TRIGGERED FADE-IN ------------------------------
     (window.requestIdleCallback || function (cb) { setTimeout(cb, 1); })(function () {
