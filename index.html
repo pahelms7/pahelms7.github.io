@@ -76,6 +76,10 @@
   <meta name="theme-color" content="#162e4a">
 
   <link rel="canonical" href="https://helmsperformance.com/">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -114,6 +118,15 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://helmsperformance.com/#website",
+        "url": "https://helmsperformance.com/",
+        "name": "Helms Performance",
+        "alternateName": "Helms Performance Sports Chiropractic & Physical Therapy",
+        "publisher": { "@id": "https://helmsperformance.com/#business" },
+        "inLanguage": "en-US"
+      },
       {
         "@type": ["MedicalBusiness", "LocalBusiness"],
         "@id": "https://helmsperformance.com/#business",
