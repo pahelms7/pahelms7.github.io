@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Clickjacking protection: break out if the page is loaded inside a frame -->
+  <script>if (window.self !== window.top) { window.top.location = window.self.location; }</script>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    (function () {
+      function loadGtag() {
+        if (window.__gtagLoaded) return; window.__gtagLoaded = true;
+        var s = document.createElement('script');
+        s.async = 1;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-2SST8FVX7Z';
+        document.head.appendChild(s);
+      }
+      var evts = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
+      function go() {
+        evts.forEach(function (e) { window.removeEventListener(e, go); });
+        loadGtag();
+      }
+      evts.forEach(function (e) { window.addEventListener(e, go, { passive: true }); });
+      setTimeout(loadGtag, 2500);
+    })();
+  </script>
+  <!-- Microsoft Clarity (deferred until interaction or idle) -->
+  <script type="text/javascript">
+    (function(){
+      function loadClarity(){
+        if (window.__clarityLoaded) return; window.__clarityLoaded = true;
+        (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "w5jyh1xhzq");
+      }
+      var evts = ['scroll','mousemove','touchstart','keydown','click'];
+      function go(){ evts.forEach(function(e){ window.removeEventListener(e, go); }); loadClarity(); }
+      evts.forEach(function(e){ window.addEventListener(e, go, {passive:true}); });
+      setTimeout(loadClarity, 3000);
+    })();
+  </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2SST8FVX7Z');
+    // Track click-to-call as a GA4 key event (Phone_Call_Conversion) -> Google Ads phone-call conversion
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var link = t && t.closest ? t.closest('a[href^="tel:"]') : null;
+      if (!link || typeof gtag !== 'function') return;
+      gtag('event', 'Phone_Call_Conversion', {
+        phone_number: link.getAttribute('href').replace('tel:', '')
+      });
+    });
+    // Track "Book An Appointment" clicks (Jane booking, opens new tab) as a GA4 event
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var link = t && t.closest ? t.closest('a[href*="janeapp.com"]') : null;
+      if (!link || typeof gtag !== 'function') return;
+      gtag('event', 'booking_appointment_click', {
+        link_url: link.getAttribute('href')
+      });
+    });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dry Needling for Knee Pain: When It Fits Into Treatment</title>
+  <meta name="description" content="Dry needling for knee pain treats the thigh and calf muscles that refer pain to the knee. Dr. Paul Helms on when it fits, when it does not, and what to expect.">
+  <meta name="keywords" content="dry needling for knee pain, dry needling knee, dry needling patellofemoral pain, dry needling quad, dry needling runners knee, knee pain treatment Bethesda MD">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#162e4a">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://helmsperformance.com/blog/dry-needling-for-knee-pain/">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://helmsperformance.com/blog/dry-needling-for-knee-pain/">
+  <meta property="og:title" content="Dry Needling for Knee Pain: When It Fits Into Treatment">
+  <meta property="og:description" content="The knee joint itself is rarely needled. Dry needling for knee pain treats the thigh, hip, and calf muscles that refer pain to the knee. When it fits, when it does not, and what a visit looks like.">
+  <meta property="og:site_name" content="Helms Performance">
+  <meta property="og:image" content="https://helmsperformance.com/assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="360">
+  <meta property="og:image:alt" content="Dr. Paul Helms coaching a standing patient through a resistance band knee exercise at Helms Performance in Bethesda, MD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://helmsperformance.com/assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp">
+
+  <!-- Article meta -->
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta property="article:author" content="Dr. Paul Helms">
+  <meta property="article:section" content="Knee Pain">
+
+  <!-- Preload LCP hero image -->
+  <link rel="preload" as="image"
+    href="/assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp"
+    imagesrcset="/assets/images/blog/dry-needling-for-knee-pain-bethesda-md-small.webp 400w, /assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp 640w"
+    imagesizes="(max-width: 768px) 100vw, 50vw"
+    fetchpriority="high">
+
+  <!-- Resource hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://helmsperformance.janeapp.com">
+
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap"></noscript>
+
+  <style>
+    /* ---- RESET -------------------------------------------------- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    img, video { max-width: 100%; display: block; }
+    ul, ol { list-style: none; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+    /* ---- TOKENS ------------------------------------------------- */
+    :root {
+      --bg:      #F8F7F4;
+      --surface: #FFFFFF;
+      --ink:     #1A1A1A;
+      --muted:   #6B7280;
+      --navy:    #1D3557;
+      --navy-dk: #162e4a;
+      --red:     #E63946;
+      /* Accessible red for TEXT on light backgrounds. --red is only 3.89:1 on
+         --bg and 4.17:1 on white, both under the 4.5:1 WCAG AA minimum.
+         This passes at 5.81:1 and 6.22:1. Use --red for fills/borders, this for text. */
+      --red-ink:     #C1121F;
+      --border:  #E5E7EB;
+      --teal:    #457B9D;
+
+      --xs: 0.5rem;
+      --sm: 1rem;
+      --md: 2rem;
+      --lg: 4rem;
+      --xl: 7rem;
+
+      --r:    12px;
+      --r-sm: 6px;
+      --max:  1100px;
+
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--bg);
+      font-synthesis: none;
+    }
+
+    /* ---- TYPE --------------------------------------------------- */
+    h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 600; line-height: 1.14; letter-spacing: -0.025em; }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.125rem);  font-weight: 600; line-height: 1.22;  letter-spacing: -0.02em;  }
+    h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.3; }
+    p  { line-height: 1.75; }
+    a  { color: inherit; text-decoration: none; }
+
+    /* ---- LAYOUT ------------------------------------------------- */
+    .wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--md); }
+    .section     { padding-block: var(--xl); }
+    .section-sm  { padding-block: var(--lg); }
+    .bg-white { background: var(--surface); }
+    .bg-gray  { background: var(--bg); }
+    .bg-navy  { background: var(--navy); color: #fff; }
+
+    /* ---- EYEBROW ----------------------------------------------- */
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.6875rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--red-ink); margin-bottom: 0.625rem;
+    }
+
+    /* ---- BUTTONS ----------------------------------------------- */
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.875rem 1.875rem; border-radius: var(--r-sm);
+      font-family: inherit; font-size: 0.9375rem; font-weight: 600;
+      text-decoration: none; cursor: pointer; border: 2px solid transparent;
+      transition: background 150ms, color 150ms, border-color 150ms, box-shadow 150ms;
+      white-space: nowrap; line-height: 1;
+      touch-action: manipulation;
+    }
+    .btn-red   { background: #D8313E;   color: #fff; border-color: #D8313E; }
+    .btn-red:hover { background: #c1121f; border-color: #c1121f; box-shadow: 0 4px 14px rgba(230,57,70,.3); }
+    .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.45); }
+    .btn-ghost:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.85); }
+    .btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+
+    /* ---- NAV ---------------------------------------------------- */
+    .nav {
+      position: fixed; inset-block-start: 0; inset-inline: 0;
+      z-index: 200;
+      display: flex; align-items: center; justify-content: space-between; gap: var(--md);
+      padding-inline: var(--md); padding-block: 1.25rem;
+      transition: background 250ms, box-shadow 250ms, padding-block 250ms;
+    }
+    .nav.scrolled {
+      background: #fff;
+      box-shadow: 0 1px 4px rgba(0,0,0,.09);
+      padding-block: 0.875rem;
+    }
+    .nav-logo {
+      font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em;
+      color: #fff; white-space: nowrap; flex-shrink: 0; text-decoration: none;
+    }
+    .nav.scrolled .nav-logo { color: var(--navy); }
+    .nav-links { display: flex; gap: 0.125rem; flex: 1; justify-content: center; align-items: center; }
+    .nav-item { position: relative; }
+    .nav-item > a {
+      display: flex; align-items: center; gap: 0.3rem;
+      color: rgba(255,255,255,.72); font-size: 0.9375rem;
+      padding: 0.4rem 0.625rem; border-radius: var(--r-sm);
+      transition: color 150ms, background 150ms; white-space: nowrap;
+    }
+    .nav-item > a:hover { color: #fff; }
+    .nav.scrolled .nav-item > a { color: var(--muted); }
+    .nav.scrolled .nav-item > a:hover { color: var(--ink); background: var(--bg); }
+    .nav-chevron {
+      width: 14px; height: 14px; flex-shrink: 0;
+      stroke: currentColor; fill: none; stroke-width: 2.5;
+      stroke-linecap: round; stroke-linejoin: round;
+      transition: transform 200ms;
+    }
+    .nav-item.open > a .nav-chevron { transform: rotate(180deg); }
+    .nav-right { display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; }
+    .nav-cta { padding: 0.625rem 1.375rem; font-size: 0.875rem; }
+
+    /* Dropdown shared */
+    .dropdown a {
+      display: block; padding: 0.5rem 1.125rem;
+      font-size: 0.9rem; color: var(--ink);
+      transition: background 100ms, color 100ms; white-space: nowrap;
+    }
+    .dropdown a:hover { background: var(--bg); color: var(--navy); }
+
+    /* Dropdown, desktop */
+    @media (min-width: 1101px) {
+      .dropdown {
+        position: absolute; top: calc(100% + 0.5rem); left: 50%;
+        background: #fff; border-radius: var(--r-sm);
+        box-shadow: 0 8px 32px rgba(0,0,0,.13), 0 0 0 1px rgba(0,0,0,.05);
+        min-width: 230px; padding: 0.375rem 0;
+        opacity: 0; visibility: hidden; pointer-events: none;
+        transform: translateX(-50%) translateY(-6px);
+        transition: opacity 150ms, transform 150ms, visibility 0s 150ms;
+        z-index: 10;
+      }
+      .dropdown::before {
+        content: ''; position: absolute;
+        inset-inline: 0; top: -0.5rem; height: 0.5rem;
+      }
+      .has-dropdown:hover .dropdown {
+        opacity: 1; visibility: visible; pointer-events: auto;
+        transform: translateX(-50%) translateY(0);
+        transition: opacity 150ms, transform 150ms, visibility 0s;
+      }
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none; flex-direction: column; justify-content: center; align-items: center;
+      gap: 5px; width: 44px; height: 44px;
+      background: transparent; border: none; cursor: pointer;
+      padding: 0; border-radius: var(--r-sm); flex-shrink: 0;
+      touch-action: manipulation;
+    }
+    .hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: rgba(255,255,255,.85); border-radius: 2px;
+      transform-origin: center;
+      transition: transform 250ms ease, opacity 200ms, width 200ms;
+    }
+    .nav.scrolled .hamburger span { background: var(--navy); }
+    .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; width: 0; }
+    .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav */
+    @media (max-width: 1100px) {
+      .hamburger { display: flex; }
+      .nav-links {
+        display: none; position: fixed; top: 62px; inset-inline: 0;
+        background: #fff; flex-direction: column; align-items: stretch;
+        gap: 0; flex: unset; justify-content: flex-start;
+        overflow-y: auto; max-height: calc(100dvh - 62px);
+        box-shadow: 0 8px 24px rgba(0,0,0,.1);
+        border-top: 1px solid var(--border);
+        padding-bottom: 1.5rem; z-index: 199;
+      }
+      .nav-links.open { display: flex; }
+      .nav-item { border-bottom: 1px solid var(--border); }
+      .nav-item:last-child { border-bottom: none; }
+      .nav-item > a {
+        color: var(--ink) !important; padding: 1rem 1.5rem;
+        border-radius: 0; justify-content: space-between; font-size: 1rem;
+        min-height: 44px;
+      }
+      .nav-item > a:hover { background: var(--bg); color: var(--navy) !important; }
+      .dropdown { display: none; background: var(--bg); border-radius: 0; padding: 0; }
+      .nav-item.open .dropdown { display: block; }
+      .dropdown a {
+        padding: 0.75rem 1.5rem 0.75rem 2.5rem;
+        border-bottom: 1px solid var(--border);
+        color: var(--muted); white-space: normal;
+        min-height: 44px; display: flex; align-items: center;
+      }
+      .dropdown li:last-child a { border-bottom: none; }
+      .dropdown a:hover { color: var(--navy); background: #e8eef4; }
+    }
+
+    /* ---- ARTICLE HERO ------------------------------------------- */
+    .post-hero {
+      position: relative;
+      background: var(--navy-dk);
+      overflow: hidden;
+    }
+    .post-hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 40%, rgba(69,123,157,.18) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 10% 80%, rgba(230,57,70,.07) 0%, transparent 60%);
+    }
+    .post-hero-grid-lines {
+      position: absolute; inset: 0; opacity: 0.035;
+      background-image:
+        linear-gradient(rgba(255,255,255,1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+    .post-hero-inner {
+      position: relative; z-index: 1; width: 100%;
+      max-width: var(--max); margin-inline: auto;
+      padding-inline: var(--md);
+      padding-block-start: 130px; padding-block-end: var(--lg);
+      display: grid; grid-template-columns: 1.1fr 0.9fr;
+      gap: var(--lg); align-items: center;
+    }
+    .post-hero-image { border-radius: 16px; overflow: hidden; }
+    .post-hero-image img {
+      width: 100%; height: clamp(260px, 34vh, 380px);
+      object-fit: cover; object-position: center;
+      border-radius: 16px; display: block;
+    }
+    @media (max-width: 768px) {
+      .post-hero-inner { grid-template-columns: 1fr; gap: var(--md); padding-block-start: 100px; }
+      .post-hero-image { order: -1; }
+      .post-hero-image img { height: 52vw; min-height: 200px; }
+    }
+    .post-tag { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(230,57,70,.15); border: 1px solid rgba(230,57,70,.3); border-radius: 100px; padding: 0.375rem 0.875rem; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #f7a0a6; margin-bottom: 1.25rem; }
+    .post-tag-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
+    .post-hero h1 { color: #fff; max-width: 18ch; margin-bottom: 1rem; }
+    .post-hero h1 span { color: #7fafc8; }
+    .post-meta {
+      display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+      font-size: 0.85rem; color: rgba(255,255,255,.5); letter-spacing: 0.02em;
+    }
+    .post-meta-sep { opacity: .4; }
+
+    /* ---- BREADCRUMB --------------------------------------------- */
+    .breadcrumb {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 0.25rem 0.375rem;
+      font-size: 0.8125rem; color: rgba(255,255,255,.45);
+      margin-bottom: 1rem;
+    }
+    .breadcrumb a { color: rgba(255,255,255,.65); transition: color 150ms; }
+    .breadcrumb a:hover { color: #fff; }
+    .bc-sep {
+      width: 14px; height: 14px; flex-shrink: 0;
+      stroke: rgba(255,255,255,.25); fill: none; stroke-width: 2;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+    .breadcrumb [aria-current="page"] { color: rgba(255,255,255,.65); font-weight: 600; }
+
+    /* ---- ARTICLE BODY ------------------------------------------- */
+    .article-body { max-width: 720px; margin-inline: auto; }
+    .article-body > .lead {
+      font-size: 1.1875rem; line-height: 1.7; color: var(--ink);
+      margin-bottom: var(--md);
+    }
+    .article-body h2 {
+      color: var(--navy); margin-top: var(--lg); margin-bottom: 0.875rem;
+    }
+    .article-body h3 {
+      color: var(--navy); font-size: 1.1875rem; margin-top: var(--md); margin-bottom: 0.5rem;
+    }
+    .article-body p {
+      color: #353a42; margin-bottom: 1.125rem; font-size: 1.0625rem;
+    }
+    .article-body ul.bullets {
+      margin: 0 0 1.25rem; padding: 0; display: flex; flex-direction: column; gap: 0.65rem;
+    }
+    .article-body ul.bullets li {
+      position: relative; padding-left: 1.5rem;
+      color: #353a42; font-size: 1.0625rem; line-height: 1.65;
+    }
+    .article-body ul.bullets li::before {
+      content: ''; position: absolute; left: 0; top: 0.6rem;
+      width: 7px; height: 7px; border-radius: 50%; background: var(--red);
+    }
+    .article-body ol.steps {
+      margin: 0 0 1.25rem; padding: 0; display: flex; flex-direction: column; gap: 0.65rem; counter-reset: step;
+    }
+    .article-body ol.steps li {
+      position: relative; padding-left: 2.25rem;
+      color: #353a42; font-size: 1.0625rem; line-height: 1.65;
+    }
+    .article-body ol.steps li::before {
+      counter-increment: step; content: counter(step);
+      position: absolute; left: 0; top: 0.1rem;
+      width: 1.6rem; height: 1.6rem; border-radius: 50%;
+      background: var(--navy); color: #fff;
+      font-size: 0.8125rem; font-weight: 600;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .article-body strong { color: var(--ink); }
+    .article-body a.inline-link { color: var(--teal); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .article-body a.inline-link:hover { color: var(--navy); }
+
+    /* ---- KEY TAKEAWAY CALLOUT ----------------------------------- */
+    .takeaway {
+      background: var(--surface);
+      border-left: 3px solid var(--teal);
+      border-radius: var(--r-sm);
+      box-shadow: 0 1px 3px rgba(0,0,0,.05);
+      padding: 1.25rem 1.5rem; margin: var(--md) 0;
+    }
+    .takeaway strong { display: block; color: var(--navy); font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.4rem; }
+    .takeaway p { margin: 0; color: var(--muted); font-size: 1rem; }
+
+    /* ---- COMPARISON TABLE --------------------------------------- */
+    .compare-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1.25rem; margin: var(--md) 0;
+    }
+    @media (max-width: 600px) { .compare-grid { grid-template-columns: 1fr; } }
+    .compare-col {
+      border-radius: var(--r); overflow: hidden;
+      border: 1.5px solid var(--border);
+    }
+    .compare-col--dn { border-color: var(--teal); }
+    .compare-header { padding: 0.875rem 1.25rem; background: var(--bg); }
+    .compare-col--dn .compare-header { background: var(--navy); }
+    .compare-badge { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .compare-col--dn .compare-badge { color: #fff; }
+    .compare-list { padding: 1.125rem 1.25rem; display: flex; flex-direction: column; gap: 0.85rem; }
+    .compare-list li { font-size: 0.9rem; color: var(--muted); line-height: 1.55; }
+    .compare-list li strong { color: var(--ink); font-weight: 600; display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.15rem; }
+
+    /* ---- INLINE CTA --------------------------------------------- */
+    .inline-cta { text-align: center; margin: var(--lg) 0 var(--md); }
+
+    /* ---- FAQ ---------------------------------------------------- */
+    .faq-wrap { max-width: 720px; margin-inline: auto; }
+    .faq-wrap details {
+      border-top: 1px solid var(--border);
+      padding-block: 1.125rem;
+    }
+    .faq-wrap details:last-child { border-bottom: 1px solid var(--border); }
+    .faq-wrap summary {
+      cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between;
+      align-items: flex-start; gap: var(--sm);
+      font-size: 1.0625rem; font-weight: 600;
+      color: var(--ink); user-select: none;
+      min-height: 44px; padding-block: 0.25rem;
+    }
+    .faq-wrap summary::-webkit-details-marker { display: none; }
+    .faq-plus {
+      flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%;
+      background: var(--bg); border: 1.5px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.125rem; font-weight: 300; color: var(--red-ink);
+      line-height: 1; margin-top: 1px;
+      transition: background 150ms, border-color 150ms, color 150ms;
+    }
+    details[open] .faq-plus { background: var(--red-ink); border-color: var(--red-ink); color: #fff; }
+    .faq-body {
+      padding-top: 0.75rem; color: var(--muted);
+      font-size: 0.9375rem; line-height: 1.72; max-width: 60ch;
+    }
+
+    /* ---- CTA BAND ----------------------------------------------- */
+    .cta-band { background: var(--navy); padding-block: var(--lg); text-align: center; }
+    .cta-band .wrap { max-width: 620px; }
+    .cta-band h2 { color: #fff; margin-bottom: 0.875rem; }
+    .cta-band p  { color: rgba(255,255,255,.65); margin-inline: auto; margin-bottom: var(--md); font-size: 1.05rem; }
+    .cta-sub { margin-top: var(--sm); font-size: 0.8125rem; color: rgba(255,255,255,.35); }
+    .cta-sub a { color: rgba(255,255,255,.5); }
+    .cta-sub a:hover { color: rgba(255,255,255,.85); }
+
+    /* ---- RELATED ------------------------------------------------ */
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    @media (max-width: 760px) { .related-grid { grid-template-columns: 1fr; } }
+    .related-card {
+      background: var(--surface); border-radius: var(--r);
+      border-left: 3px solid var(--red); padding: 1.25rem 1.5rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,.05);
+      transition: box-shadow 200ms, transform 200ms; display: block; color: inherit;
+    }
+    .related-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,.09); transform: translateY(-2px); }
+    .related-card span { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red-ink); }
+    .related-card h3 { color: var(--navy); margin-top: 0.4rem; }
+
+    /* ---- FOOTER ------------------------------------------------- */
+    footer {
+      background: #111827; color: rgba(255,255,255,.55);
+      padding-block: var(--xl) var(--lg);
+    }
+    .footer-top {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: var(--lg); margin-bottom: var(--xl);
+    }
+    .footer-brand strong { display: block; color: #fff; font-size: 1.0625rem; margin-bottom: 0.625rem; }
+    .footer-brand p { font-size: 0.9rem; max-width: 28ch; line-height: 1.65; }
+    .footer-col h3 {
+      color: rgba(255,255,255,.3); font-size: 0.6875rem;
+      letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.875rem;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-col a { color: rgba(255,255,255,.52); font-size: 0.9375rem; transition: color 150ms; }
+    .footer-col a:hover { color: #fff; }
+    .footer-hours { font-size: 0.9rem; line-height: 2.1; }
+    .footer-bottom {
+      padding-top: var(--md); border-top: 1px solid rgba(255,255,255,.07);
+      display: flex; justify-content: space-between;
+      font-size: 0.8125rem; flex-wrap: wrap; gap: 0.5rem;
+    }
+    .footer-bottom a { color: rgba(255,255,255,.35); }
+    .footer-bottom a:hover { color: rgba(255,255,255,.75); }
+    @media (max-width: 860px) {
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) { .footer-top { grid-template-columns: 1fr; } }
+
+    /* ---- ANIMATIONS -------------------------------------------- */
+    .fade {
+      opacity: 0; transform: translateY(20px);
+      transition: opacity .5s ease, transform .5s ease;
+    }
+    .fade.in { opacity: 1; transform: translateY(0); }
+    .d1 { transition-delay: .1s; }
+    .d2 { transition-delay: .2s; }
+    .d3 { transition-delay: .3s; }
+    @media (prefers-reduced-motion: reduce) {
+      .fade, .fade.in { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ---- SKIP LINK + FOCUS ------------------------------------- */
+    .skip-link {
+      position: absolute; top: -100%; left: 1rem;
+      background: var(--navy); color: #fff;
+      font-size: 0.9rem; font-weight: 600;
+      padding: 0.625rem 1.125rem; border-radius: var(--r-sm);
+      z-index: 9999; text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; outline: 3px solid var(--teal); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: var(--r-sm); }
+    .btn:focus-visible { outline-offset: 3px; }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  
+    /* Mobile nav fit: the longer "Book Your First Visit" label needs room.
+       Vertical padding and font-size are left untouched so nav height stays
+       identical and the .nav-links dropdown (top:62px) remains aligned. */
+    @media (max-width: 1100px){
+      .nav{gap:1rem}
+      .nav-logo{min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
+      .nav-right{flex-shrink:0}
+    }
+    @media (max-width: 600px){
+      .nav{padding-inline:1rem;gap:.6rem}
+      .nav-logo{font-size:.9rem}
+      .nav-right{gap:.5rem}
+      .nav-cta{padding-inline:.7rem}
+    }
+    @media (max-width: 400px){
+      .nav-cta{padding-inline:.55rem}
+    }
+
+    /* Reference table (shared pattern from condition pages) */
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border-radius: var(--r);
+      box-shadow: 0 2px 12px rgba(0,0,0,.06);
+      margin-bottom: 1.5rem;
+    }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      font-size: 0.9rem;
+      min-width: 680px;
+    }
+    .compare-table th {
+      background: var(--navy);
+      color: #fff;
+      padding: 0.875rem 1.125rem;
+      text-align: left;
+      font-size: 0.8125rem; font-weight: 600;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .compare-table td {
+      padding: 0.875rem 1.125rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .compare-table td strong { color: var(--ink); display: block; margin-bottom: 0.15rem; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tbody tr:nth-child(even) td { background: rgba(248,247,244,.65); }
+    .compare-table tbody tr:hover td { background: #eef2f7; transition: background 120ms; }
+    .table-note {
+      font-size: 0.9rem; color: var(--muted); max-width: none;
+      padding: 0.25rem 0;
+    }
+    .table-note a {
+      color: var(--navy); font-weight: 600;
+      text-decoration: underline; text-underline-offset: 3px;
+    }
+    .table-note a:hover { color: var(--red-ink); }
+  </style>
+
+  <!-- JSON-LD: BlogPosting schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Dry Needling for Knee Pain: When It Fits Into Treatment",
+  "description": "Dry needling for knee pain treats the thigh and calf muscles that refer pain to the knee. Dr. Paul Helms on when it fits, when it does not, and what to expect.",
+  "image": "https://helmsperformance.com/assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Paul Helms",
+    "jobTitle": "Sports Chiropractor",
+    "worksFor": {
+      "@id": "https://helmsperformance.com/#business"
+    }
+  },
+  "publisher": {
+    "@id": "https://helmsperformance.com/#business"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://helmsperformance.com/blog/dry-needling-for-knee-pain/"
+  },
+  "articleSection": "Knee Pain",
+  "inLanguage": "en-US"
+}
+  </script>
+
+  <!-- JSON-LD: MedicalBusiness (LocalBusiness) schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Helms Performance",
+    "description": "Sports chiropractic and sports physical therapy in Bethesda, MD. Dr. Paul Helms offers dry needling, Active Release Technique, fascial stretch therapy, and more.",
+    "url": "https://helmsperformance.com",
+    "telephone": "+13015785197",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7625 Wisconsin Ave, Suite 219",
+      "addressLocality": "Bethesda",
+      "addressRegion": "MD",
+      "postalCode": "20814",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.9865208,
+      "longitude": -77.0941841
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday"],
+        "opens": "09:00:00",
+        "closes": "18:00:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Thursday"],
+        "opens": "09:00:00",
+        "closes": "19:00:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday"],
+        "opens": "09:00:00",
+        "closes": "17:00:00"
+      }
+    ],
+    "medicalSpecialty": "PhysicalTherapy",
+    "priceRange": "$$",
+    "image": [
+      "https://helmsperformance.com/assets/images/misc/sports-rehab-bethesda-md.webp",
+      "https://helmsperformance.com/assets/images/misc/Sports-Chiropractor-Paul-Helms-Bethesda-MD.webp",
+      "https://helmsperformance.com/assets/images/misc/dr-paul-helms-sports-chiropractor-bethesda-md.webp"
+    ],
+    "@id": "https://helmsperformance.com/#business"
+  }
+  </script>
+
+  <!-- JSON-LD: BreadcrumbList schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://helmsperformance.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://helmsperformance.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dry Needling for Knee Pain",
+      "item": "https://helmsperformance.com/blog/dry-needling-for-knee-pain/"
+    }
+  ]
+}
+  </script>
+
+  <!-- JSON-LD: FAQPage schema -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you dry needle the knee itself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Almost never. The joint, the kneecap tendon, and the ligaments are not where the filament goes. Dry needling for knee pain targets the muscles above and below the knee: the quadriceps, hip muscles, hamstrings, and calf. Those muscles refer pain into the knee and change how it tracks and loads. Treating them is what changes how the knee feels, and it keeps the needle away from the structures that do not need it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does dry needling help runner's knee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can, as part of a plan. Runner's knee, or patellofemoral pain, almost always involves tight quads and weak or tight hips that change how the kneecap tracks. Needling those muscles can reduce pain in the short term and make strengthening easier to start. A 2021 review found a small added benefit when needling was combined with exercise. The exercise is still what fixes it over 8 to 12 weeks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sessions does knee pain take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most people feel a difference in a step-down or squat test the same day. Needling is usually used in the first 2 to 4 visits, then tapers off as strengthening takes over. The full plan for most knee pain runs 8 to 12 weeks, because the quads and hips need that long to get meaningfully stronger. If nothing has changed by the fourth visit, we change the plan or refer you for imaging."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can dry needling help knee arthritis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can help the muscles around an arthritic knee, not the joint itself. When a knee is stiff and sore, the quads and hamstrings guard it and get tight, which adds to the pain. Needling those muscles can make walking and exercise more comfortable, and small trials support that as an add-on to strengthening. It does not regrow cartilage or change what an X-ray shows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I run or lift after dry needling in my thigh?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with adjustments. A walk or an easy jog the same day helps the soreness settle, so an easy run is fine. Moderate lifting is fine too. Skip heavy squats, max-effort lunges, and hill repeats for 24 to 48 hours, since those load the muscles we just treated. After that, return to your modified training plan, which we will have gone over with you at the visit."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+</head>
+
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- NAV -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main">
+    <a href="/" class="nav-logo">Helms Performance</a>
+
+    <ul class="nav-links" id="nav-links">
+
+      <li class="nav-item has-dropdown">
+        <a href="/services/">
+          Services
+          <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <ul class="dropdown">
+          <li><a href="/services/dry-needling/">Dry Needling</a></li>
+          <li><a href="/services/myofascial-release/">Myofascial Release</a></li>
+          <li><a href="/services/sports-chiropractor/">Sports Chiropractic</a></li>
+          <li><a href="/services/sports-physical-therapy/">Sports Physical Therapy</a></li>
+          <li><a href="/services/active-release-technique/">Active Release Technique</a></li>
+          <li><a href="/services/vertigo-physical-therapy/">Vertigo Physical Therapy</a></li>
+          <li><a href="/services/fascial-stretch-therapy/">Fascial Stretch Therapy</a></li>
+          <li><a href="/services/manual-therapy/">Manual Therapy</a></li>
+          <li><a href="/services/therapeutic-massage/">Therapeutic Massage</a></li>
+          <li><a href="/services/functional-strength-training/">Functional Strength Training</a></li>
+          <li><a href="/services/personal-training/">Personal Training</a></li>
+          <li><a href="/services/telehealth-physical-therapy/">Telehealth Physical Therapy</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item has-dropdown">
+        <a href="/conditions/">
+          Conditions
+          <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <ul class="dropdown">
+          <li><a href="/conditions/back-pain/">Back Pain</a></li>
+          <li><a href="/conditions/neck-pain/">Neck Pain</a></li>
+          <li><a href="/conditions/shoulder-pain/">Shoulder Pain</a></li>
+          <li><a href="/conditions/knee-pain/">Knee Pain</a></li>
+          <li><a href="/conditions/hip-pain/">Hip Pain</a></li>
+          <li><a href="/conditions/sciatica/">Sciatica Pain</a></li>
+          <li><a href="/conditions/elbow-pain/">Elbow Pain</a></li>
+          <li><a href="/conditions/ankle-pain/">Ankle Pain</a></li>
+          <li><a href="/conditions/wrist-pain/">Wrist Pain</a></li>
+          <li><a href="/conditions/tmj/">TMJ Pain</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item"><a href="/about/">About</a></li>
+      <li class="nav-item"><a href="/blog/">Blog</a></li>
+      <li class="nav-item"><a href="/contact/">Contact</a></li>
+
+    </ul>
+
+    <div class="nav-right">
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="https://helmsperformance.janeapp.com/#/staff_member/1/treatment/13" target="_blank" rel="noopener noreferrer" class="btn btn-red nav-cta">Book Your First Visit</a>
+    </div>
+  </nav>
+
+  <!-- ARTICLE HERO -->
+  <header class="post-hero" id="main-content" tabindex="-1">
+    <div class="post-hero-bg" aria-hidden="true"></div>
+    <div class="post-hero-grid-lines" aria-hidden="true"></div>
+    <div class="post-hero-inner">
+      <div class="post-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <svg class="bc-sep" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          <a href="/blog/">Blog</a>
+          <svg class="bc-sep" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          <span aria-current="page">Dry Needling for Knee Pain</span>
+        </nav>
+        <div class="post-tag"><span class="post-tag-dot" aria-hidden="true"></span>Knee Pain &middot; Bethesda, MD</div>
+        <h1>Dry Needling for Knee Pain: <span>When It Fits Into Treatment</span></h1>
+        <div class="post-meta">
+          <span>By Dr. Paul Helms</span>
+          <span class="post-meta-sep">|</span>
+          <span>7 min read</span>
+          <span class="post-meta-sep">|</span>
+          <span>Updated December 2026</span>
+        </div>
+      </div>
+      <div class="post-hero-image">
+        <img
+          src="/assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp"
+          srcset="/assets/images/blog/dry-needling-for-knee-pain-bethesda-md-small.webp 400w, /assets/images/blog/dry-needling-for-knee-pain-bethesda-md.webp 640w"
+          sizes="(max-width: 768px) 100vw, 50vw"
+          width="640" height="360"
+          alt="Dr. Paul Helms coaching a standing patient through a resistance band knee exercise at Helms Performance in Bethesda, MD"
+          fetchpriority="high">
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ARTICLE BODY -->
+  <article class="section bg-white">
+    <div class="wrap">
+      <div class="article-body">
+
+<p class="lead"><strong>Dry needling for knee pain</strong> places a thin, solid filament into tight knots in the thigh, hip, and calf muscles that pull on the knee and refer pain to it. The knee joint itself is rarely needled. Dry needling fits best for kneecap pain and muscle tightness around the knee, and it works as one part of a plan built on strengthening.</p>
+
+        <p>Knee pain shows up at the worst moments. The last mile of a long run, the first flight of stairs in the morning, standing up from a low chair. Whether you are training for a half marathon or you want to kneel in the garden again, the question is the same: can needling help a knee, and is it the right tool for yours?</p>
+
+        <p>In my practice at Helms Performance in Bethesda, MD, the knee is where I have to be most honest about what dry needling can and cannot do. For some knees it is a useful opener. For others it is the wrong tool. Here is how I decide.</p>
+
+        <div class="takeaway">
+          <strong>In one sentence</strong>
+          <p>Dry needling can calm the tight thigh and hip muscles that drag on a sore knee, but the knee gets better because of the strength work that follows, not the needle alone.</p>
+        </div>
+
+        <h2>How Does Dry Needling for Knee Pain Work?</h2>
+        <p>Here is the part most people do not expect: we almost never put a needle into the knee. The knee is a hinge between two long levers, and most of what you feel there is decided by the muscles above and below it. When the quadriceps, hip muscles, or calf develop trigger points, tender knots that stay partly contracted, they refer pain into the knee and change how the kneecap tracks when you squat, run, or climb stairs.</p>
+        <p>Dry needling places a filament into those knots. The muscle often twitches once and lets go, and a squat or step down usually feels smoother afterward. That gives us a window to load the knee the right way. For the full explanation, see our guide on <a class="inline-link" href="/blog/how-does-dry-needling-work/">how dry needling works</a>.</p>
+        <div class="inline-cta">
+          <a href="https://helmsperformance.janeapp.com/#/staff_member/1/treatment/13" target="_blank" rel="noopener noreferrer" class="btn btn-red">Book Your First Visit</a>
+        </div>
+
+        <h2>Which Muscles Do We Treat for Knee Pain?</h2>
+        <p>The exam decides, and where your pain sits gives us the first clue. Our <a class="inline-link" href="/blog/knee-pain-location-chart/">knee pain location chart</a> explains what each spot usually means. The muscles we needle line up with those locations:</p>
+        <div class="table-wrap" role="region" aria-label="Knee pain location and the muscles usually needled" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr><th scope="col">Where the knee hurts</th><th scope="col">Muscles we usually check and needle</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Front, around or under the kneecap</strong></td><td>Quadriceps, especially the inner quad (vastus medialis) and rectus femoris</td></tr>
+              <tr><td><strong>Outside of the knee</strong></td><td>Tensor fasciae latae and the outer quad (vastus lateralis), which tension the IT band</td></tr>
+              <tr><td><strong>Inside of the knee</strong></td><td>Adductors and the inner quad</td></tr>
+              <tr><td><strong>Back of the knee</strong></td><td>Hamstrings, popliteus, and the upper calf (gastrocnemius)</td></tr>
+              <tr><td><strong>Deep, hard to point to</strong></td><td>Gluteus medius and minimus, which refer pain down the thigh toward the knee</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">The location points us toward the muscles to examine. The exam, not the chart, decides what gets needled.</p>
+
+        <h2>When Does Dry Needling Fit a Knee Problem?</h2>
+        <p>Dry needling earns a place in the plan when muscle is driving the pain or blocking the exercise that would fix it. The good fits:</p>
+        <ul class="bullets">
+          <li><strong>Kneecap pain</strong> (patellofemoral pain, often called runner's knee) that flares on stairs, hills, and long sitting. Tight quads and hips are almost always part of it.</li>
+          <li><strong>IT band pain</strong> on the outside of the knee in runners and cyclists. The tight tissue is the tensor fasciae latae and outer quad, not the band itself.</li>
+          <li><strong>Stiff, guarded thigh muscles after knee surgery</strong>, once your surgeon has cleared you for soft tissue work.</li>
+          <li><strong>Hamstring or calf tightness</strong> that pulls behind the knee after a jump in training volume.</li>
+          <li><strong>Knee osteoarthritis</strong>, as a comfort tool for the muscles that guard a stiff joint. It does not change the joint, but it can make walking and strengthening easier.</li>
+        </ul>
+
+        <h2>When Is Dry Needling the Wrong Tool for a Knee?</h2>
+        <p>Needling does not fix anything inside the joint. We hold off, and often refer out, when the exam shows:</p>
+        <ul class="bullets">
+          <li>A knee that is swollen, hot, or gave out during a specific injury, which points to a ligament, meniscus, or cartilage problem that needs an orthopedic opinion</li>
+          <li>A knee that locks or catches, which suggests something mechanical inside the joint</li>
+          <li>Pain with fever, redness, or no clear cause, which needs a physician first</li>
+                  </ul>
+        <p>In those cases, needling the quad might feel nice for an afternoon and waste the time you should spend getting a diagnosis. Our <a class="inline-link" href="/conditions/knee-pain/">knee pain</a> page covers how we sort out which kind of knee pain you have.</p>
+
+        <h2>Does Dry Needling Help Knee Pain? What the Research Shows</h2>
+        <p>The research on dry needling for the knee is thinner than for the neck or back, and I want to be upfront about that:</p>
+        <ul class="bullets">
+          <li>A <strong>2021 systematic review and meta-analysis in Physical Therapy</strong> pooled trials of dry needling for patellofemoral pain and found it reduced pain in the short term, with a small added benefit when it was combined with exercise. The authors rated the evidence low to moderate quality.</li>
+          <li>For <strong>knee osteoarthritis</strong>, several small trials have found that needling the quadriceps and hip muscles reduces pain and improves function over the following weeks, especially when added to exercise.</li>
+          <li>The strongest evidence for most knee pain, by a wide margin, supports <strong>progressive strengthening of the quads and hips</strong>. Needling is an add-on that makes that work more tolerable.</li>
+        </ul>
+        <p>That matches what I see. Needling gives a sore knee a few easier days. Needling plus 8 to 12 weeks of the right loading gives people their stairs and long runs back.</p>
+
+        <h2>What Happens at a Dry Needling Visit for Knee Pain?</h2>
+        <p>Every visit at Helms Performance is a full hour, one-on-one with Dr. Helms, at a flat fee of $165. Dry needling is included, never billed separately. A first visit usually goes like this:</p>
+        <ol class="steps">
+          <li><strong>History and exam.</strong> When it started, what you were doing more of, which movements hurt, and a hands-on check of the joint. We watch you squat, step down, and balance on one leg.</li>
+          <li><strong>We explain the plan.</strong> You will know which muscles we are treating and why.</li>
+          <li><strong>We needle a few points.</strong> Usually in the quads, hip, or calf. The thigh muscles are large, so the ache runs deeper than in the neck and the twitch can be strong. It passes in a minute or two.</li>
+          <li><strong>We pair it with hands-on care.</strong> Soft tissue work along the thigh and joint mobilization at the knee, hip, or ankle if those are stiff.</li>
+          <li><strong>We retest and start strengthening.</strong> We recheck the step down and teach you the first two or three exercises for home.</li>
+        </ol>
+        <p>Our <a class="inline-link" href="/services/dry-needling/">dry needling in Bethesda, MD</a> page covers how visits work. Most people feel a difference in the step-down test the same day. The full plan usually runs 8 to 12 weeks, with needling tapering off as the strength work takes over.</p>
+
+        <h2>What Should You Expect Afterward?</h2>
+        <p>Expect the thigh or calf to feel sore for 24 to 48 hours, like after a hard leg day. A walk or an easy jog the same day helps it settle. Moderate lifting is fine. Skip heavy squats, max-effort lunges, and hill repeats for a day or two. A small bruise at a needle site is normal.</p>
+        <p>Call us if you notice any of the following:</p>
+        <ul class="bullets">
+          <li>Soreness that is getting worse after 48 hours instead of better</li>
+          <li>New swelling in the knee itself</li>
+          <li>New numbness or tingling down the leg</li>
+          <li>Redness, warmth, or swelling at a needle site</li>
+        </ul>
+        <p>Our post on <a class="inline-link" href="/blog/dry-needling-side-effects/">dry needling side effects</a> covers what is normal in more detail.</p>
+
+        <h2>Why Strengthening Still Does the Healing</h2>
+        <p>Dry needling helps a muscle relax. It does not make a muscle stronger, and most knee pain is a strength and load problem at its core. The knee gets better when the quads and hips can absorb more force than the stairs, the trail, or the pickleball court asks of them. That is sports physical therapy work: split squats, step downs, hip strengthening, and calf raises, progressed over weeks. Needling early makes those exercises less painful to start.</p>
+        <p>Dr. Paul Helms is a licensed sports chiropractor with advanced training in dry needling, Active Release Technique, and sports physical therapy. He works with weekend runners, retirees, and professional athletes in the NFL and NBA.</p>
+
+        <h2>Final Thoughts from Dr. Helms</h2>
+        <p>The knee is where I most often tell someone that dry needling is not the answer, and where I most often use it as the opener for the thing that is. If your pain comes from tight, overworked muscles around the knee, needling can make the first weeks of rehab much easier. If it comes from inside the joint, you need a diagnosis, not a needle, and we will tell you so.</p>
+        <p>Whether you want to finish your next race or get through a day of errands comfortably, we'll help you get back to work, back in the game, and back to the activities you love.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- FAQ -->
+  <section class="section bg-gray" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sh" style="text-align:center; margin-bottom:var(--lg);">
+        <span class="eyebrow">Common Questions</span>
+        <h2 id="faq-h" style="color:var(--navy);">Dry Needling for Knee Pain FAQs</h2>
+      </div>
+      <div class="faq-wrap">
+        <details>
+          <summary>Can you dry needle the knee itself? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-body">Almost never. The joint, the kneecap tendon, and the ligaments are not where the filament goes. Dry needling for knee pain targets the muscles above and below the knee: the quadriceps, hip muscles, hamstrings, and calf. Those muscles refer pain into the knee and change how it tracks and loads. Treating them is what changes how the knee feels, and it keeps the needle away from the structures that do not need it.</div>
+        </details>
+        <details>
+          <summary>Does dry needling help runner's knee? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-body">It can, as part of a plan. Runner's knee, or patellofemoral pain, almost always involves tight quads and weak or tight hips that change how the kneecap tracks. Needling those muscles can reduce pain in the short term and make strengthening easier to start. A 2021 review found a small added benefit when needling was combined with exercise. The exercise is still what fixes it over 8 to 12 weeks.</div>
+        </details>
+        <details>
+          <summary>How many sessions does knee pain take? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-body">Most people feel a difference in a step-down or squat test the same day. Needling is usually used in the first 2 to 4 visits, then tapers off as strengthening takes over. The full plan for most knee pain runs 8 to 12 weeks, because the quads and hips need that long to get meaningfully stronger. If nothing has changed by the fourth visit, we change the plan or refer you for imaging.</div>
+        </details>
+        <details>
+          <summary>Can dry needling help knee arthritis? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-body">It can help the muscles around an arthritic knee, not the joint itself. When a knee is stiff and sore, the quads and hamstrings guard it and get tight, which adds to the pain. Needling those muscles can make walking and exercise more comfortable, and small trials support that as an add-on to strengthening. It does not regrow cartilage or change what an X-ray shows.</div>
+        </details>
+        <details>
+          <summary>Can I run or lift after dry needling in my thigh? <span class="faq-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-body">Yes, with adjustments. A walk or an easy jog the same day helps the soreness settle, so an easy run is fine. Moderate lifting is fine too. Skip heavy squats, max-effort lunges, and hill repeats for 24 to 48 hours, since those load the muscles we just treated. After that, return to your modified training plan, which we will have gone over with you at the visit.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="section-sm bg-white" aria-labelledby="related-h">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:var(--md);">
+        <span class="eyebrow">Keep Reading</span>
+        <h2 id="related-h" style="color:var(--navy); font-size:1.5rem;">Related from the blog</h2>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="/services/dry-needling/">
+          <span>Service</span>
+          <h3>Dry Needling in Bethesda, MD</h3>
+        </a>
+        <a class="related-card" href="/conditions/knee-pain/">
+          <span>Condition</span>
+          <h3>Knee Pain Treatment in Bethesda, MD</h3>
+        </a>
+        <a class="related-card" href="/blog/knee-pain-location-chart/">
+          <span>Blog</span>
+          <h3>Knee Pain Location Chart</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band" aria-label="Book Your First Visit">
+    <div class="wrap">
+      <h2>Ready to Take the Stairs Without Thinking About Your Knee?</h2>
+      <p>Let us find out whether muscle or joint is driving your knee pain and start the right plan the same day. Book an hour with Dr. Helms in Bethesda, MD and get back to work, back in the game, and back to the activities you love.</p>
+      <a href="https://helmsperformance.janeapp.com/#/staff_member/1/treatment/13" target="_blank" rel="noopener noreferrer" class="btn btn-red">Book Your First Visit</a>
+      <p class="cta-sub">Or call <a href="tel:3015785197">301-578-5197</a> to speak with our team</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer aria-label="Site footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong>Helms Performance</strong>
+          <p>Sports chiropractic and physical therapy in Bethesda, MD.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="/services/dry-needling/">Dry Needling</a></li>
+            <li><a href="/services/myofascial-release/">Myofascial Release</a></li>
+            <li><a href="/services/active-release-technique/">Active Release Technique</a></li>
+            <li><a href="/services/vertigo-physical-therapy/">Vertigo Physical Therapy</a></li>
+            <li><a href="/services/sports-chiropractor/">Sports Chiropractic</a></li>
+            <li><a href="/services/fascial-stretch-therapy/">Fascial Stretch Therapy</a></li>
+            <li><a href="/services/telehealth-physical-therapy/">Telehealth Physical Therapy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <ul>
+            <li><a href="/about">About Dr. Helms</a></li>
+            <li><a href="/conditions">Conditions</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="https://helmsperformance.janeapp.com/#/staff_member/1/treatment/13" target="_blank" rel="noopener noreferrer">Book Your First Visit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Hours</h3>
+          <div class="footer-hours">
+            <div>Mon, Tue, Wed: 9AM to 6PM</div>
+            <div>Thursday: 9AM to 7PM</div>
+            <div>Friday: 9AM to 5PM</div>
+          </div>
+          <p style="margin-top:.875rem; font-size:.9rem; line-height:1.8;">
+            <a href="tel:3015785197">301-578-5197</a><br>
+            7625 Wisconsin Ave, Suite 219<br>
+            Bethesda, MD 20814
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>2025 Helms Performance. All rights reserved.</span>
+        <a href="/privacy-policy/">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ---- NAV SCROLL STATE (rAF-throttled) -----------------------
+    (function () {
+      var nav = document.getElementById('main-nav');
+      if (!nav) return;
+      var ticking = false;
+      function update() {
+        nav.classList.toggle('scrolled', window.scrollY > 40);
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+      }, { passive: true });
+      update();
+    }());
+
+    // ---- HAMBURGER + MOBILE NAV ---------------------------------
+    (function () {
+      var hamburger = document.getElementById('hamburger');
+      var navLinks  = document.getElementById('nav-links');
+      if (!hamburger || !navLinks) return;
+
+      function closeAll() {
+        navLinks.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        navLinks.querySelectorAll('.nav-item.open').forEach(function (i) { i.classList.remove('open'); });
+      }
+
+      hamburger.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var opening = !navLinks.classList.contains('open');
+        if (opening) {
+          navLinks.classList.add('open');
+          hamburger.setAttribute('aria-expanded', 'true');
+          document.body.style.overflow = 'hidden';
+          var first = navLinks.querySelector('.nav-item > a');
+          if (first) setTimeout(function () { first.focus(); }, 50);
+        } else {
+          closeAll();
+          hamburger.focus();
+        }
+      });
+
+      navLinks.querySelectorAll('.has-dropdown > a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (window.innerWidth > 1100) return;
+          e.preventDefault();
+          var item = link.closest('.nav-item');
+          var wasOpen = item.classList.contains('open');
+          navLinks.querySelectorAll('.nav-item.open').forEach(function (i) { i.classList.remove('open'); });
+          if (!wasOpen) item.classList.add('open');
+        });
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('#main-nav')) closeAll();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+          closeAll();
+          hamburger.focus();
+        }
+      });
+    }());
+
+    // ---- DESKTOP DROPDOWN KEYBOARD NAVIGATION -------------------
+    (function () {
+      document.querySelectorAll('.has-dropdown').forEach(function (item) {
+        var trigger  = item.querySelector(':scope > a');
+        var dropdown = item.querySelector('.dropdown');
+        if (!trigger || !dropdown) return;
+
+        trigger.setAttribute('aria-haspopup', 'true');
+        trigger.setAttribute('aria-expanded', 'false');
+
+        function open()  { trigger.setAttribute('aria-expanded', 'true');  }
+        function close() { trigger.setAttribute('aria-expanded', 'false'); }
+
+        item.addEventListener('mouseenter', open);
+        item.addEventListener('mouseleave', close);
+
+        trigger.addEventListener('keydown', function (e) {
+          if (window.innerWidth <= 1100) return;
+          var links = Array.from(dropdown.querySelectorAll('a'));
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') { e.preventDefault(); open(); links[0].focus(); }
+          if (e.key === 'ArrowUp')   { e.preventDefault(); open(); links[links.length - 1].focus(); }
+        });
+
+        dropdown.addEventListener('keydown', function (e) {
+          if (window.innerWidth <= 1100) return;
+          var links = Array.from(dropdown.querySelectorAll('a'));
+          var idx   = links.indexOf(document.activeElement);
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            if (idx < links.length - 1) links[idx + 1].focus();
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            if (idx > 0) links[idx - 1].focus();
+            else { close(); trigger.focus(); }
+          } else if (e.key === 'Escape') {
+            e.preventDefault(); close(); trigger.focus();
+          } else if (e.key === 'Tab') {
+            setTimeout(function () {
+              if (!item.contains(document.activeElement)) close();
+            }, 0);
+          }
+        });
+      });
+    }());
+
+    // ---- SCROLL-TRIGGERED FADE-IN ------------------------------
+    (window.requestIdleCallback || function (cb) { setTimeout(cb, 1); })(function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.fade').forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.fade').forEach(function (el) { io.observe(el); });
+    });
+  </script>
+
+</body>
+</html>
